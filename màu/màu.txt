@@ -1,0 +1,6 @@
+color: #027373; 
+color: #038C7F; 
+color: #A9D9D0; 
+color: #F2E7DC; 
+color: #0D0D0D; 
+
